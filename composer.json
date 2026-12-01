@@ -1,0 +1,47 @@
+{
+    "name": "stougeiro/structure-contract",
+    "description": "Contracts for structured data: immutable structures and schema validation.",
+    "type": "library",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "stougeiro",
+            "email": "sidneytougeiro@gmail.com"
+        }
+    ],
+    "keywords": [
+        "structure",
+        "immutable",
+        "schema",
+        "validation",
+        "contract",
+        "interface",
+        "php"
+    ],
+    "support": {
+        "issues": "https://github.com/stougeiro/structure-contract/issues",
+        "source": "https://github.com/stougeiro/structure-contract"
+    },
+    "funding": [
+        {
+            "type": "buymeacoffee",
+            "url": "https://www.buymeacoffee.com/stougeiro"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "STDW\\Contract\\Structure\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.2"
+    },
+    "scripts": {
+        "stan": "@php vendor/bin/phpstan analyse -c phpstan.neon"
+    }
+}
